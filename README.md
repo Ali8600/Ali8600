@@ -1,5 +1,5 @@
 # About Me:
-Software Engineer @ Brainchimps | M.Sc AI Engineering from Uni Passau<br><br>
+Software Engineer @ Brainchimps |  M.Sc Artificial Intelligence Engineering @ Universität Passau <br><br>
 
 
 ## 🌐 Socials:
