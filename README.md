@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 Software Engineer @ Brainchimps | M.Sc AI Engineering from Uni Passau<br><br>
 
 
